@@ -23,7 +23,7 @@ The player-list options in the main Settings menu (columns, size and so on) work
 
 ## Install
 
-Copy `gui_advplayerslist.lua` into `Beyond-All-Reason/data/LuaUI/Widgets/`, then start a game or run `/luaui reload`.
+Copy `gui_advanced_players_list.lua` into `Beyond-All-Reason/data/LuaUI/Widgets/`, then start a game or run `/luaui reload`.
 
 This is a separate copy, so it won't pick up later changes BAR makes to the built-in list.
 
