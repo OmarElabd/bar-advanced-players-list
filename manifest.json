@@ -1,0 +1,10 @@
+{
+	"id": "gui_advplayerslist",
+	"version": "1.0.0",
+	"display_name": "Advanced Players List",
+	"author": "OmarElabd",
+	"discord_link": "",
+	"github_link": "https://github.com/OmarElabd/bar-advanced-players-list",
+	"description": "A replacement for the built-in player list that shows teammates' factions during placement and fills in enemy factions once you scout them.",
+	"last_updated": "2026-12-04T05:18:47.000Z"
+}
